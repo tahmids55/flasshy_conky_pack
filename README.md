@@ -23,3 +23,8 @@ A modern, flashy system monitor widget for Linux.
 ## ⚙️ Customization
 - **Weather Location:** The widget auto-detects your location via IP.
 - **Network Interface:** If WiFi doesn't show, edit `~/.conkyrc` and change `wlan0` to your interface name (find it with `ip link`).
+
+
+
+## ⚙️ Preview
+![alt text](image.png)
