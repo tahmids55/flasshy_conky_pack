@@ -17,7 +17,7 @@ A modern, flashy system monitor widget for Linux.
    ```
 3. Start Conky:
    ```bash
-   conky &
+   conky
    ```
 
 ## ⚙️ Customization
